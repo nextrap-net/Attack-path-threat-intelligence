@@ -17,6 +17,7 @@ Each daily report lists denoised unique attack paths: static assets and high git
 | Date | Overview |
 | --- | --- |
 | 2026-10-01 | [查看](2026/10/01/index.md) |
+| 2026-10-02 | [查看](2026/10/02/index.md) |
 | 2026-11-01 | [查看](2026/11/01/index.md) |
 | 2026-11-02 | [查看](2026/11/02/index.md) |
 | 2026-11-03 | [查看](2026/11/03/index.md) |
